@@ -1,0 +1,14 @@
+out/
+build/
+dist/
+backups/
+firmware/
+*.img
+*.dtb
+*.dtbo
+*.ko
+*.cpio*
+*.jks
+*.key
+*.pem
+__pycache__/
